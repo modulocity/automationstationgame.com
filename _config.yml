@@ -20,7 +20,7 @@ title                    : "Automation Station"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Automation Station"
-description              : "Automation Station: a game about automation"
+description              : "Build a sprawling factory on a tiny island in this cozy automation game. Piece together modular machines, solve crafting puzzles, and automate production. Use what you make to expand your island into new biomes and discover resources for more advanced machinery."
 url                      : # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "modulocity/automationstationgame.com" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -85,7 +85,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : /assets/images/title_cover.png # Open Graph/Twitter default site image
+og_image                 : /assets/images/art/main_capsule.png # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -112,7 +112,7 @@ author:
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope"
-      # url: "mailto:automationstationgame@gmail.com"
+      # url: "mailto:automation.station.game@gmail.com"
     - label: "scottjdaley.github.io"
       icon: "fas fa-fw fa-link"
       url: "https://scottjdaley.github.io"
@@ -158,7 +158,7 @@ footer:
       url: "https://store.steampowered.com/app/1991250/Automation_Station/"
     - label: ""
       icon: "fas fa-fw fa-envelope"
-      url: "mailto:automationstationgame@gmail.com"
+      url: "mailto:automation.station.game@gmail.com"
 
 
 # Reading Files

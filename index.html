@@ -1,36 +1,50 @@
 ---
-title: " "
 layout: custom_home
-# classes: wide
 header:
-  overlay_color: "#000"
-  overlay_filter: linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0))
-  overlay_image: /assets/images/library_hero.png
+  overlay_filter: linear-gradient(to right, rgba(0, 0, 0, 0.90), rgba(0, 0, 0, 0.68) 43%, rgba(0, 0, 0, 0.05) 85%)
+  overlay_image: /assets/game/island.webp
+  og_image: /assets/images/art/main_capsule.png
   actions:
     - label: "Wishlist on Steam"
       url: https://store.steampowered.com/app/1991250/Automation_Station/
-excerpt: "Explore a mysterious planet, harvest and refine resources, discover new technology, craft machines, and set up automated factories."
-feature_row:
-  - image_path: /assets/images/gifs/laser_mining_compressed.gif
-    alt: "collect"
-    title: "COLLECT"
-    excerpt: 'Discover and harvest the resources you find throughout the world.'
-  - image_path: /assets/images/gifs/machines.gif
-    alt: "craft"
-    title: "CRAFT"
-    excerpt: 'Craft machines to automate your collection, refinement, and crafting tasks.'
-feature_row2:
-  - image_path: /assets/images/gifs/automation.gif
-    alt: "automate"
-    title: "AUTOMATE"
-    excerpt: 'Scale up your factory with fully automated assembly lines.'
-  - image_path: /assets/images/gifs/splitters.gif
-    alt: "innovate"
-    title: "INNOVATE"
-    excerpt: 'There are many different ways to accomplish a goal in Automation Station. Each of the individual machines are simple on their own but can be combined to create sophisticated behavior. Design your own splitting mechanism, an item sorter, or anything you dream up.'
+gameplay:
+  - title: Build a factory that runs itself
+    media: 01-furnace
+    scene: B0XB0T heats a furnace by laser, then lets a burner and mechanical arms take over.
+    description: |
+      Your mining laser can heat a furnace, but who’ll keep it hot while you’re out gathering ore?
+
+      Stock your canisters, add a coal burner, and let mechanical arms do the loading and unloading. Now you’re free to figure out how to automate the mining, too.
+  - title: Mix and match machines
+    media: 02-machine-recipes
+    scene: Different combinations of machines turn raw materials into finished items.
+    description: An extruder and a coiler turn iron into springs. Swap the coiler for a cutter and you’ll get rods. Your production line is the recipe.
+  - title: Stack and assemble
+    media: 03-stacking-loop
+    scene: Copper wire stacked on iron travels along a single belt into an assembler that makes stators.
+    description: How do you feed several items into an assembler on a single belt? Stack them! The tricky part is getting them in the right order.
+  - title: Expand your island
+    media: 04-geoformer
+    scene: A Geoformer adds new hexes along the edge of the island.
+    description: Running out of room? Supply a Geoformer with parts from your factory and switch it on to expand your island. Reach new biomes and gather the resources you’ll need to unlock and build more advanced machines.
 ---
 
-{% include feature_row id="feature_row" %}
+<p class="game-intro">You play as B0XB0T, a capable little robot with a powerful mining laser. You’ve got a factory to build and a tiny island to expand.</p>
 
-{% include feature_row id="feature_row2" %}
+<div class="gameplay">
+  {% for feature in page.gameplay %}
+    {% assign media = feature.media | prepend: '/assets/game/' | relative_url %}
+    <section>
+      <h2><img src="{{ media }}.png" alt="{{ feature.title }}" width="1170" height="144"></h2>
+      <video muted loop playsinline controls preload="none" width="1170" height="468"
+             poster="{{ media }}.webp" src="{{ media }}.webm" aria-label="{{ feature.scene }}">
+        <a href="{{ media }}.webm">{{ feature.scene }}</a>
+      </video>
+      {{ feature.description | markdownify }}
+    </section>
+  {% endfor %}
+</div>
 
+<p class="game-outro">There’s no combat or time pressure. Spend all afternoon perfecting your factory layout or embrace the belt spaghetti.</p>
+
+<script src="{{ '/assets/js/gameplay.js' | relative_url }}" defer></script>

@@ -3,87 +3,139 @@ title: "Press Kit"
 permalink: /presskit.html
 author: Automation Station
 author_profile: true
-toc: true
-toc_sticky: true
+classes: wide
 sidebar:
-  - title: "Factsheet"
-    text: >
-      **Developer:** <br>
-        Scott Daley <br>
-        Based in Seattle, Washington <br>
+  - title: Factsheet
+    text: |
+      **Developer**<br>
+      Scott Daley<br>
+      Seattle, Washington
 
-      **Game State**: <br>
-        Early Development <br>
+      **Game state**<br>
+      Alpha
 
-      **Early Access**: <br>
-        Currently Planned <br>
+      **Planned Early Access**<br>
+      2028
 
-      **Game Engine**: <br>
-        Unity <br>
+      **Platform**<br>
+      [Windows on Steam](https://store.steampowered.com/app/1991250/Automation_Station/)
 
-      **Release Date:** <br>
-        TBD <br>
-    
-      **Platforms**:
-       - Windows <br>
-       - *TBD* <br>
-  
-      **Genres**:
-       - Automation <br>
-       - Crafting <br>
-       - Resource Management <br>
+      **Players**<br>
+      Single-player
 
-    # text: "- **Developer:** <br>
-    #          Scott Daley <br>
-    #          Based in Seattle, Washington \n
-    #        - **Release Date:** TBD <br>"
+      **Genres**<br>
+      Automation, crafting, resource management
+
+      **Engine**<br>
+      Unity
+screenshots:
+  - B0XB0T and the factory
+  - Planning a conveyor route
+  - Mining ore with a laser
+  - Expanding the island with a Geoformer
+  - Assembling stators from stacked items
+  - A compact island factory
+  - Furnaces at night
+  - A sprawling production line
+  - Unlocking the stacker in the tech tree
+  - Conveyor ramps and shaft power
+  - Hand-cranked copper presses
+artwork:
+  - name: Main capsule
+    file: main_capsule
+  - name: Store page background
+    file: page_background
+  - name: Header capsule
+    file: header_capsule
+    style: banner
+  - name: Small capsule
+    file: small_capsule
+    preview: /assets/images/art/small_capsule.png
+    style: banner
+  - name: Vertical capsule
+    file: vertical_capsule
+    style: portrait
+  - name: Library capsule
+    file: library_capsule
+    style: portrait
+  - name: Library hero
+    file: library_hero
+    preview: /assets/game/island.webp
+    style: wide-art
 ---
 
+<nav class="press-links" aria-label="Press kit">
+  <a href="#features">Features</a>
+  <a href="#screenshots">Screenshots</a>
+  <a href="#artwork">Artwork</a>
+  <a href="#logo">Logo</a>
+  <a href="#contact">Contact</a>
+</nav>
+
 ## Description
-> Explore a mysterious planet, harvest and refine resources, discover new technology, craft machines, and set up automated factories.
 
-Automation Station is a game about automation. You'll start with nothing but soon discover raw resources to collect. Refine and craft resources into machines to automate your harvesting, refining, and crafting tasks. Eventually, you will be able to link up your machines with conveyor belts and other gadgets to create large automated assembly lines. As you scale up, you will unlock more areas of the world to find new resources and machines to improve and expand your factory.
+*Automation Station* is a cozy, single-player factory-building game by Scott Daley. On a tiny island, players piece together modular machines to solve crafting puzzles and use what they make to expand the island.
 
-In this game, you build your factory the way you want. You'll have access to modular pieces that can be combined in many different ways to achieve your goals. You might like to take your time designing a perfectly efficient factory. Or perhaps you prefer a quick and sloppy approach so long as it gets the job done. There is no wrong way to play.
+Players take control of B0XB0T, a little robot whose mining laser can both break rocks and heat a furnace. At first, B0XB0T feeds the furnace one piece of ore at a time. With a coal burner to keep it hot and mechanical arms to load and unload it, B0XB0T can head off to mine more ore. Then it’s time to automate the mining.
+
+As the factory grows, each new machine changes what players can make. The challenge is finding room for it all on an uneven island. Players can reroute belts, move an entire production line, or put the factory to work making more land.
 
 ## Features
-- **DEEP CRAFTING:** Collect, refine, process, and craft new items using a variety of machines.
-- **FACTORY AUTOMATION:** Use conveyor belts, arms, sensors, and other gadgets to create a fully automated factory.
-- **EXPANDING WORLD:** Discover pylons that require a continuous flow of manufactured goods to power up. Once powered, the pylons will unlock additional areas of the map.
-- **DISCOVERIES:** Explore the world to discover and unlock new machines. Use what you've found to expand the capabilities of your factory, allowing you to venture out further.
-- **UPGRADES & VEHICLES:** Discover upgrades for your playable character or vehicles to make it easier and more enjoyable to navigate the world.
+
+- **Design a recipe with machines.** Feed extruded iron into a coiler to make springs. Swap in a cutter to make rods. The materials and the connections determine what comes out.
+- **Stack items on a moving belt.** A single conveyor can carry several ingredients into an assembler. The order matters. To make a stator, stack copper wire on top of an iron ingot.
+- **Build across uneven terrain.** Route conveyors up slopes and fit heat sources, spinning shafts, and power cables around the island’s hex grid. Pick up and rotate a whole production line when space gets tight.
+- **See the factory at work.** The chunky, toy-like machines show what’s inside them. Follow individual items along a belt and watch furnaces glow as they heat up.
+- **Expand the island.** Supply a Geoformer with manufactured items to create space for new production lines. New biomes with their own resources and crafting challenges are planned for Early Access.
+- **Set your own pace.** With no combat or time pressure, players can fine-tune a layout, embrace the belt spaghetti, or build a contraption just to watch it run.
 
 ## History
 
-I (Scott Daley) started working on Automation Station in the spring of 2020. Initially, it was just a little side project that I would spend time on after work. The game (if you could even call it that) was entirely about conveyor belts for about a year. There was a period of several weeks where a friend and I worked out a complex set of equations to describe the motion and blockages of items in a conveyor belt network. In the summer of 2020, I quit my day job as a software engineer to work full time on Automation Station.
-
-The game has evolved quite a bit in terms of gameplay and graphics, but it has a long way to go. I am the sole developer on the game, but my brother has been helping to create an automated pipeline for building new versions of the game.
+Scott Daley started *Automation Station* as a side project in the spring of 2020. He spent weeks with a friend working out how items move and pile up on a network of conveyor belts. In the summer of 2020, he left his software engineering job to work on the game full time. Those first conveyor belts still sit at the heart of the factory.
 
 ## Screenshots
 
-<figure>
-	<a href="/assets/images/screenshots/screenshot_1.png"><img src="/assets/images/screenshots/screenshot_1.png"></a>
-  <a href="/assets/images/screenshots/screenshot_2.png"><img src="/assets/images/screenshots/screenshot_2.png"></a>
-  <a href="/assets/images/screenshots/screenshot_3.png"><img src="/assets/images/screenshots/screenshot_3.png"></a>
-  <a href="/assets/images/screenshots/screenshot_4.png"><img src="/assets/images/screenshots/screenshot_4.png"></a>
-  <a href="/assets/images/screenshots/screenshot_5.png"><img src="/assets/images/screenshots/screenshot_5.png"></a>
-</figure>
+Select an image to preview it or its caption to download the original PNG.
+
+<div class="press-gallery">
+{% for scene in page.screenshots %}
+  {% assign file = '/assets/images/screenshots/screenshot_' | append: forloop.index | append: '.png' | relative_url %}
+  <div>
+    <a href="{{ file }}"><img src="{{ '/assets/images/press/screenshot_' | relative_url }}{{ forloop.index }}.webp" alt="{{ scene }}" loading="lazy"></a>
+    <a href="{{ file }}" download>{{ scene }} ↓</a>
+  </div>
+{% endfor %}
+</div>
 
 ## Artwork
 
-<figure>
-	<a href="/assets/images/art/header_capsule.png"><img src="/assets/images/art/header_capsule.png"></a>
-  <a href="/assets/images/art/library_capsule.png"><img src="/assets/images/art/library_capsule.png"></a>
-  <a href="/assets/images/art/square_thumbnail.png"><img src="/assets/images/art/square_thumbnail.png"></a>
-  <a href="/assets/images/art/vertical_capsule.png"><img src="/assets/images/art/vertical_capsule.png"></a>
-</figure>
-
+<div class="press-gallery">
+{% for art in page.artwork %}
+  {% assign file = '/assets/images/art/' | append: art.file | append: '.png' | relative_url %}
+  {% assign preview = '/assets/images/press/' | append: art.file | append: '.webp' %}
+  <div class="{{ art.style }}">
+    <a href="{{ file }}"><img src="{{ art.preview | default: preview | relative_url }}" alt="{{ art.name }}" loading="lazy"></a>
+    <a href="{{ file }}" download>{{ art.name }} ↓</a>
+    {% if art.file == 'header_capsule' %}
+      · <a href="{{ '/assets/images/art/library_header.png' | relative_url }}" download>Library header ↓</a>
+    {% endif %}
+  </div>
+{% endfor %}
+</div>
 
 ## Logo
-![Logo](/assets/images/assets/logo.png)
+
+<a href="{{ site.logo | relative_url }}"><img src="{{ '/assets/images/art/library_logo.png' | relative_url }}" alt="Automation Station" loading="lazy"></a>
+
+<nav class="press-links" aria-label="Download transparent logos">
+  <a href="{{ site.logo | relative_url }}" download>Full logo (PNG) ↓</a>
+  <a href="{{ '/assets/images/art/library_logo.png' | relative_url }}" download>Library logo (PNG) ↓</a>
+</nav>
 
 ## Monetization Permission
+
 I, Scott Daley, allow and encourage players to create, share, and monetize their gameplay videos from Automation Station on social platforms including, but not limited to, YouTube, Twitch, Twitter, Instagram, and Reddit.
 
 ## Contact
-**Email:** [automationstationgame@gmail.com](mailto:automationstationgame@gmail.com)
+
+[automation.station.game@gmail.com](mailto:automation.station.game@gmail.com)
