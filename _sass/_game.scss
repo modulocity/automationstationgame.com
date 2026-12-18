@@ -1,0 +1,76 @@
+.layout--custom_home {
+  .page__hero--overlay .page__title {
+    @extend .visually-hidden;
+  }
+
+  .page__hero--overlay .page__lead {
+    max-width: 39ch;
+    line-height: 1.45;
+  }
+
+  .game-intro, .game-outro {
+    max-width: 65ch;
+    margin: 1.5em auto;
+    text-align: center;
+  }
+
+  .gameplay {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5em 2em;
+
+    h2 {
+      border: 0;
+      margin: 0 0 0.5em;
+      padding: 0;
+    }
+
+    img, video {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    video { margin-bottom: 0.8em; }
+    p { font-size: 0.92em; }
+    p:last-child { margin-bottom: 0; }
+  }
+
+  @media (max-width: 800px) {
+    .gameplay { grid-template-columns: 1fr; }
+    .page__hero--overlay {
+      background-color: rgba(0, 0, 0, 0.48);
+      background-blend-mode: normal, multiply;
+    }
+  }
+}
+
+.press-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1.25em;
+  margin: 1em 0;
+}
+
+.press-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  @media (max-width: 640px) { grid-template-columns: 1fr; }
+  gap: 1.25em;
+  font-size: 0.8em;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #111b26;
+    border-radius: 0.5em;
+    margin-bottom: 0.4em;
+  }
+
+  .portrait img { aspect-ratio: 4 / 5; }
+  .banner img { aspect-ratio: 3 / 1; }
+  .wide-art { grid-column: 1 / -1; }
+  .wide-art img { aspect-ratio: auto; }
+}

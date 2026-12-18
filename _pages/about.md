@@ -1,7 +1,8 @@
 ---
 title: "About"
-excerpt: "Automation Station is a game about automation."
 permalink: /about.html
 ---
 
-Automation Station is a videogame about automation.
+{{ site.description }}
+
+[Wishlist Automation Station on Steam](https://store.steampowered.com/app/1991250/Automation_Station/)
