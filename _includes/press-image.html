@@ -1,0 +1,4 @@
+<div class="press-image {{ include.style }}">
+  <a href="{{ include.file | relative_url }}"><img src="{{ include.preview | default: include.file | relative_url }}" alt="{{ include.name | escape }}" loading="lazy"></a>
+  {% include press-download.html url=include.file label=include.name %}
+</div>

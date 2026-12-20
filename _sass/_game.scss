@@ -8,10 +8,67 @@
     line-height: 1.45;
   }
 
-  .game-intro, .game-outro {
-    max-width: 65ch;
-    margin: 1.5em auto;
-    text-align: center;
+  #main {
+    max-width: none;
+    padding: 0;
+
+    .wrapper {
+      max-width: $max-width;
+      padding-inline: 1em;
+    }
+  }
+
+  .gameplay p { font-size: 0.92em; }
+
+  .game-outro {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: clamp(340px, 30vw, 540px);
+    margin-top: 2.5em;
+    padding-block: 3em;
+    color: #fff;
+    background: #030a13;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(to right, rgba(#030a13, 0.94), rgba(#030a13, 0.76) 35%, rgba(#030a13, 0.06) 55%),
+        url("../game/factory-night.webp") center 55% / cover;
+    }
+
+    .wrapper { position: relative; }
+
+    h2 {
+      margin: 0;
+      padding: 0;
+      border: 0;
+      font-size: $type-size-2;
+    }
+
+    p {
+      width: 44%;
+      max-width: 37ch;
+      margin: 0.7em 0 0;
+      font-size: 1.05em;
+    }
+
+    @media (max-width: 800px) {
+      min-height: 0;
+      padding-block: 14em 2em;
+
+      &::before {
+        height: 17em;
+        background:
+          linear-gradient(to bottom, transparent 52%, rgba(#030a13, 0.8) 83%, #030a13),
+          url("../game/factory-night.webp") center bottom / cover;
+      }
+
+      h2 { font-size: clamp(1.45em, 7.8vw, 1.95em); }
+      p { width: auto; }
+    }
   }
 
   .gameplay {
@@ -32,7 +89,6 @@
     }
 
     video { margin-bottom: 0.8em; }
-    p { font-size: 0.92em; }
     p:last-child { margin-bottom: 0; }
   }
 
@@ -45,19 +101,46 @@
   }
 }
 
-.press-links {
+.press-kit {
+  .toc .nav__title {
+    background: $link-color;
+    color: #111b26;
+  }
+}
+
+.press-heading {
   display: flex;
+  align-items: center;
+  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 0.4em 1.25em;
-  margin: 1em 0;
+  gap: 0.5em;
+  margin: 2.5em 0 0.7em;
+  padding-bottom: 0.6em;
+  border-bottom: 1px solid $border-color;
+
+  h2 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
 }
 
 .press-gallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  @media (max-width: 640px) { grid-template-columns: 1fr; }
-  gap: 1.25em;
+  gap: 1em;
   font-size: 0.8em;
+
+  @media (max-width: 640px) { grid-template-columns: 1fr; }
+
+  .portrait img { aspect-ratio: 4 / 5; }
+  .banner img { aspect-ratio: 2.14; }
+  .wide-art { grid-column: 1 / -1; }
+  .wide-art img { aspect-ratio: auto; }
+}
+
+.press-image {
+  position: relative;
 
   img {
     display: block;
@@ -66,11 +149,158 @@
     object-fit: contain;
     background: #111b26;
     border-radius: 0.5em;
-    margin-bottom: 0.4em;
+  }
+}
+
+.press-logos {
+  text-align: center;
+
+  .press-image {
+    display: grid;
+    align-items: center;
+    aspect-ratio: 5 / 3;
+    background: #111b26;
+    border-radius: 0.5em;
+    margin-bottom: 0.5em;
   }
 
-  .portrait img { aspect-ratio: 4 / 5; }
-  .banner img { aspect-ratio: 3 / 1; }
-  .wide-art { grid-column: 1 / -1; }
-  .wide-art img { aspect-ratio: auto; }
+  // Show the transparent canvas of each export at its actual aspect ratio.
+  img {
+    aspect-ratio: auto;
+    background: repeating-conic-gradient(#243446 0 25%, #1c2b3d 0 50%) 0 0 / 20px 20px;
+  }
+}
+
+.studio-logos {
+  margin-top: 1.25em;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  .press-image {
+    display: block;
+    aspect-ratio: auto;
+  }
+
+  img {
+    padding: 1em 0.5em;
+    height: 13em;
+
+    @media (hover: none), (max-width: 640px) {
+      height: 12em;
+      padding-bottom: 54px;
+    }
+  }
+
+  .press-image:not(.white) img {
+    background: repeating-conic-gradient(#d3dce4 0 25%, #e4ebf0 0 50%) 0 0 / 20px 20px;
+  }
+}
+
+.page__content a.press-download,
+.sidebar a.press-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.75rem;
+  min-height: 2.2rem;
+  border-radius: 2rem;
+  background: $link-color;
+  color: #111b26;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+
+  span { margin-left: 0.4rem; }
+
+  &:hover, &:focus-visible {
+    text-decoration: none;
+    background: #fff;
+    color: #111b26;
+  }
+}
+
+.press-kit .sidebar {
+  opacity: 1;
+
+  @media (min-width: $large) and (max-height: 1000px) {
+    .author__urls {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .h-card { margin: 0; }
+    h3 { margin-top: 0.5em; }
+    p, li { font-size: 15px; }
+    p {
+      margin: 0.6em 0;
+      line-height: 1.35;
+    }
+  }
+
+  a.press-download {
+    margin: 0 0 0.5em;
+    box-sizing: border-box;
+    max-width: 100%;
+    min-height: 44px;
+    padding: 0.5em 1.3em;
+    font-size: 14px;
+    white-space: normal;
+
+    @media (min-width: $large) and (max-width: $x-large - 1px) {
+      font-size: 13px;
+      padding-inline: 15px;
+    }
+
+    svg { width: 17px; }
+    span { margin-left: 0.4em; }
+  }
+}
+
+.press-image a.press-download {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 0.5rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  color: #fff;
+  background: rgba(#111b26, 0.9);
+  box-shadow: 0 0 0 1px rgba(#fff, 0.35);
+
+  span {
+    max-width: 0;
+    margin-left: 0;
+    overflow: hidden;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: max-width 0.18s, margin-left 0.18s;
+    }
+  }
+
+  &:hover, &:focus-visible {
+    background: $link-color;
+    color: #111b26;
+
+    span {
+      margin-left: 0.4rem;
+      max-width: 6rem;
+    }
+  }
+}
+
+.studio-logos a.press-download {
+  font-size: 13px;
+  right: 6px;
+  bottom: 6px;
+
+  @media (max-width: 640px) {
+    span { display: none; }
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .press-image:not(:hover):not(:focus-within) a.press-download {
+    opacity: 0;
+    pointer-events: none;
+  }
 }

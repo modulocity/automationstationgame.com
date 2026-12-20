@@ -12,9 +12,9 @@ gameplay:
     media: 01-furnace
     scene: B0XB0T heats a furnace by laser, then lets a burner and mechanical arms take over.
     description: |
-      Your mining laser can heat a furnace, but who’ll keep it hot while you’re out gathering ore?
+      You play as B0XB0T, a capable little robot with a powerful mining laser. You can heat a furnace yourself, but who’ll keep it hot while you’re out gathering ore?
 
-      Stock your canisters, add a coal burner, and let mechanical arms do the loading and unloading. Now you’re free to figure out how to automate the mining, too.
+      Stock your canisters, add a coal burner, and let mechanical arms do the loading and unloading.
   - title: Mix and match machines
     media: 02-machine-recipes
     scene: Different combinations of machines turn raw materials into finished items.
@@ -29,9 +29,7 @@ gameplay:
     description: Running out of room? Supply a Geoformer with parts from your factory and switch it on to expand your island. Reach new biomes and gather the resources you’ll need to unlock and build more advanced machines.
 ---
 
-<p class="game-intro">You play as B0XB0T, a capable little robot with a powerful mining laser. You’ve got a factory to build and a tiny island to expand.</p>
-
-<div class="gameplay">
+<div class="gameplay wrapper">
   {% for feature in page.gameplay %}
     {% assign media = feature.media | prepend: '/assets/game/' | relative_url %}
     <section>
@@ -45,6 +43,11 @@ gameplay:
   {% endfor %}
 </div>
 
-<p class="game-outro">There’s no combat or time pressure. Spend all afternoon perfecting your factory layout or embrace the belt spaghetti.</p>
+<section class="game-outro">
+  <div class="wrapper">
+    <h2>Build at your own pace</h2>
+    <p>There’s no combat or time pressure. Spend all afternoon perfecting your factory layout or embrace the belt spaghetti.</p>
+  </div>
+</section>
 
 <script src="{{ '/assets/js/gameplay.js' | relative_url }}" defer></script>
