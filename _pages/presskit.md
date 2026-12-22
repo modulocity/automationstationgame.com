@@ -46,6 +46,14 @@ screenshots:
   - Conveyor ramps and shaft power
   - Hand-cranked copper presses
 artwork:
+  - name: Small island factory with the Automation Station logo
+    file: thumbnail_1_with_logo
+  - name: Small island factory without the logo
+    file: thumbnail_1_no_logo
+  - name: Expanded island factory with the Automation Station logo
+    file: thumbnail_2_with_logo
+  - name: Expanded island factory without the logo
+    file: thumbnail_2_no_logo
   - name: Main capsule
     file: main_capsule
   - name: Store page background

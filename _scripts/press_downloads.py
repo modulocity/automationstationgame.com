@@ -21,6 +21,10 @@ shots = sorted(
 )
 art = images / "art"
 artwork = [
+    art / "thumbnail_1_with_logo.png",
+    art / "thumbnail_1_no_logo.png",
+    art / "thumbnail_2_with_logo.png",
+    art / "thumbnail_2_no_logo.png",
     art / "main_capsule.png",
     art / "page_background.png",
     art / "header_capsule.png",
