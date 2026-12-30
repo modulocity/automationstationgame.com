@@ -87,6 +87,12 @@ Players take control of B0XB0T, a capable little robot whose powerful mining las
 
 As the factory grows, each new machine changes what players can make. The challenge is finding room for it all on an uneven island. Players can reroute belts, move an entire production line, or put the factory to work making more land.
 
+## Gameplay trailer
+
+{% include video id=site.first_trailer_id provider="youtube" %}
+
+[Watch on YouTube](https://youtu.be/{{ site.first_trailer_id }}) · [Download the 1080p MP4](https://drive.google.com/file/d/1PtAKB3fXwNvEJw36p1hHNWUsZe2GgZig/view?usp=drive_link) · [Thumbnails and artwork](https://drive.google.com/drive/folders/1aCsquNIL0nvKgKLy4o4M0gSovEG6hSMa?usp=sharing)
+
 ## Features
 
 - **Mix and match machines.** Feed extruded iron into a coiler to make springs. Swap in a cutter to make rods. The materials and the connections determine what comes out.

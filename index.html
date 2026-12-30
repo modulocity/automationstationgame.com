@@ -29,6 +29,10 @@ gameplay:
     description: Running out of room? Supply a Geoformer with parts from your factory and switch it on to expand your island. Reach new biomes and gather the resources you’ll need to unlock and build more advanced machines.
 ---
 
+<section class="wrapper" aria-label="Gameplay trailer">
+  {% include video id=site.first_trailer_id provider="youtube" %}
+</section>
+
 <div class="gameplay wrapper">
   {% for feature in page.gameplay %}
     {% assign media = feature.media | prepend: '/assets/game/' | relative_url %}

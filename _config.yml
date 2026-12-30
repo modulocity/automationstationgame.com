@@ -17,6 +17,7 @@ minimal_mistakes_skin    : "custom" # "air", "aqua", "contrast", "dark", "dirt",
 # Site Settings
 locale                   : "en-US"
 title                    : "Automation Station"
+first_trailer_id         : "WIGrdg6g1Q8"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Automation Station"
